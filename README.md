@@ -124,7 +124,7 @@ python employee_manager.py
 
 🎓 B.Tech – Computer Science (AI & Data Science)<br>
 
-📧 **Email:** <jabbireddy-aswini-2005><br>
+📧 **Email:** <aswinireddy76702@gmail.com><br>
 
 🌐 GitHub: https://github.com/jabbireddy-aswini-2005
 
