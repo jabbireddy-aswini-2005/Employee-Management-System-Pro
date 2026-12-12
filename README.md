@@ -120,7 +120,7 @@ python employee_manager.py
 
 ## 👨‍💻 Author
 
-**Jayavardhan Reddy Kommuru**
+**Jabbireddy Aswini**
 
 🎓 B.Tech – Computer Science (AI & Data Science)<br>
 
